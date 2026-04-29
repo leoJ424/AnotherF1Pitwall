@@ -7,7 +7,11 @@ authors = [
     { name = "Joel Tharappel", email = "joelmani@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastf1>=3.8.2",
+    "numpy>=2.4.4",
+    "pandas>=2.3.3",
+]
 
 [build-system]
 requires = ["uv_build>=0.11.7,<0.12.0"]
@@ -48,6 +52,10 @@ strict = true
 warn_unreachable = true
 warn_redundant_casts = true
 warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["fastf1.*"]
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

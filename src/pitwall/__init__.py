@@ -1,2 +1,1 @@
-def hello() -> str:
-    return "Hello from pitwall!"
+"""F1 Monte Carlo race strategy simulator."""

@@ -1,5 +1,5 @@
-from pitwall import hello
+from pitwall.data import load_session
 
 
-def test_hello_returns_greeting() -> None:
-    assert hello() == "Hello from pitwall!"
+def test_load_session_is_importable() -> None:
+    assert callable(load_session)

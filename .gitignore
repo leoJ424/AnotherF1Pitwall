@@ -22,6 +22,7 @@ wheels/
 .ruff_cache/
 .mypy_cache/
 .cache/
+.ipynb_checkpoints/
 
 # Environment files
 .env
